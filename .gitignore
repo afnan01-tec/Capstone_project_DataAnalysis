@@ -1,0 +1,7 @@
+# Large raw dataset
+/data/nyc_restaurant_inspections_raw.csv
+
+# Python environments and generated files
+.venv/
+__pycache__/
+.ipynb_checkpoints/
